@@ -174,3 +174,10 @@
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
 }
 
+
+/* Force-hide .nl-wrap. It is not rendered by our own components (likely injected by a third-party script),
+   so this lives outside any @layer to beat every other rule. */
+.nl-wrap,
+[class~="nl-wrap"] {
+  display: none !important;
+}
